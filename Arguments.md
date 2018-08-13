@@ -1,3 +1,14 @@
+## Usage
+```
+@bot.argument( name, type=str, default=None )
+```
+```
+@bot.argument("name")
+@bot.argument("text+")
+@bot.argument("[count]", int, 10)
+@bot.argument("member", discord.Member)
+@bot.argument("member", discord.Member, "author")
+```
 ### (delete-pinned) - Flag without text  
 The flag does not have text after it, it is stored as True or False.  
 The position does not matter.
